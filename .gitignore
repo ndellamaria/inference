@@ -1,0 +1,26 @@
+# virtual environment
+.venv/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.so
+
+# test artifacts
+.pytest_cache/
+
+# HuggingFace model weights (downloaded locally)
+*.bin
+*.safetensors
+*.gguf
+models/
+
+# environment variables
+.env
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
